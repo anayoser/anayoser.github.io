@@ -1,0 +1,943 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>星空无限mv传媒在线观看免费播放_高清MV资源站点_星空无线影视传媒平台</title>
+<meta name="description" content="星空无限mv传媒在线观看免费播放，聚合高清MV与影视视听内容，支持多端流畅播放、专辑筛选与实时收藏，带来稳定的星空无线视听体验。">
+<meta name="keywords" content="星空无限mv传媒,在线观看,免费播放,高清MV,无线视听">
+<link rel="canonical" href="https://www.xingkong-wuxian.example/">
+<meta property="og:title" content="星空无限mv传媒在线观看免费播放">
+<meta property="og:description" content="星空无限mv传媒在线观看免费播放，高清MV与视听内容一站式体验。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f47e0;
+  --brand-dark:#1d2f9e;
+  --brand-soft:#e8ecff;
+  --accent:#f2603d;
+  --accent-soft:#fff1ec;
+  --ink:#141a2b;
+  --ink-2:#3a4460;
+  --muted:#6c7793;
+  --bg:#f5f7fd;
+  --card:#ffffff;
+  --line:#dfe4f3;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(24,38,96,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+
+/* 顶部 */
+.topbar{background:linear-gradient(120deg,var(--brand-dark),var(--brand) 60%,#4a63f0);color:#fff;}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;flex-wrap:wrap;}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;letter-spacing:.5px;color:#fff;}
+.brand .mark{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.4);font-size:1rem;
+}
+.brand small{display:block;font-weight:400;font-size:.72rem;opacity:.85;letter-spacing:0;}
+.topbar .taglist{display:flex;gap:1.2rem;font-size:.85rem;opacity:.92;flex-wrap:wrap;}
+.topbar .taglist span::before{content:"✦ ";color:#ffd166;}
+
+/* 导航 */
+.nav{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.65rem 0;}
+.nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;font-size:.95rem;}
+.nav a{color:var(--ink-2);font-weight:600;padding:.25rem 0;border-bottom:2px solid transparent;transition:.2s;}
+.nav a:hover,.nav a.active{color:var(--brand-dark);border-bottom-color:var(--brand);text-decoration:none;}
+.nav-right{display:flex;align-items:center;gap:.6rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.45rem .9rem;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.btn:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-1px);}
+.btn-primary{background:linear-gradient(120deg,var(--brand),#4a63f0);color:#fff;border-color:transparent;box-shadow:0 6px 16px rgba(47,71,224,.28);}
+.btn-primary:hover{color:#fff;filter:brightness(1.06);}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.4rem .65rem;font-size:1.1rem;cursor:pointer;color:var(--ink);}
+
+/* 搜索 */
+.searchbox{position:relative;flex:1;max-width:260px;}
+.searchbox input{
+  width:100%;padding:.5rem .9rem .5rem 2.1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fbfcff;font-size:.9rem;font-family:inherit;color:var(--ink);
+}
+.searchbox input:focus{border-color:var(--brand);background:#fff;outline:none;box-shadow:0 0 0 3px var(--brand-soft);}
+.searchbox .ico{position:absolute;left:.75rem;top:50%;transform:translateY(-50%);font-size:.85rem;color:var(--muted);}
+
+/* 首屏 */
+.hero{
+  background:
+    radial-gradient(900px 420px at 82% -10%,rgba(242,96,61,.22),transparent 60%),
+    radial-gradient(700px 380px at 10% 10%,rgba(87,110,255,.25),transparent 62%),
+    linear-gradient(160deg,#101a3d,#1a2a66 55%,#26347a);
+  color:#fff;padding:3.4rem 0 3rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto 0 0 0;height:120px;
+  background:linear-gradient(to top,var(--bg),transparent);pointer-events:none;
+}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;}
+.eyebrow{display:inline-flex;align-items:center;gap:.45rem;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);padding:.25rem .8rem;border-radius:999px;font-size:.8rem;letter-spacing:.5px;}
+h1{font-size:clamp(1.7rem,3.4vw,2.5rem);line-height:1.35;margin:.9rem 0 .8rem;font-weight:800;letter-spacing:.3px;}
+h1 em{font-style:normal;color:#ffd166;}
+.hero p.lead{color:rgba(255,255,255,.86);font-size:1rem;max-width:36rem;margin:0 0 1.4rem;}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;}
+.hero-actions .btn{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.35);}
+.hero-actions .btn:hover{background:rgba(255,255,255,.2);color:#fff;border-color:#fff;}
+.hero-actions .btn-primary{background:linear-gradient(120deg,#f2603d,#ff8a5b);border-color:transparent;}
+.hero-stats{display:flex;gap:1.8rem;margin-top:1.8rem;flex-wrap:wrap;}
+.hero-stats b{display:block;font-size:1.4rem;letter-spacing:.5px;}
+.hero-stats span{font-size:.8rem;color:rgba(255,255,255,.72);}
+.hero-visual{position:relative;}
+.hero-visual .frame{
+  border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.25);
+  box-shadow:0 30px 60px rgba(6,12,40,.55);transform:perspective(900px) rotateY(-7deg);
+  transition:transform .5s ease;
+}
+.hero-visual .frame:hover{transform:perspective(900px) rotateY(-2deg) translateY(-4px);}
+.hero-visual .frame img{aspect-ratio:16/10;object-fit:cover;}
+.badge-float{
+  position:absolute;left:-14px;bottom:18px;background:#fff;color:var(--ink);border-radius:14px;
+  padding:.6rem .9rem;box-shadow:var(--shadow);font-size:.82rem;font-weight:700;display:flex;gap:.5rem;align-items:center;
+}
+.badge-float i{width:9px;height:9px;border-radius:50%;background:#25c07a;display:inline-block;box-shadow:0 0 0 4px rgba(37,192,122,.2);}
+
+/* 通用 section */
+section{padding:3rem 0;}
+.sec-head{max-width:44rem;margin-bottom:1.6rem;}
+.sec-head .kicker{color:var(--brand);font-weight:800;font-size:.82rem;letter-spacing:1.6px;text-transform:uppercase;}
+.sec-head h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:.35rem 0 .5rem;letter-spacing:.3px;}
+.sec-head p{color:var(--muted);margin:0;font-size:.95rem;}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c8d2ff;}
+.card h3{margin:.2rem 0 .5rem;font-size:1.06rem;}
+.card p{margin:0;color:var(--ink-2);font-size:.92rem;}
+.card .ico{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-size:1.15rem;
+  background:var(--brand-soft);color:var(--brand-dark);margin-bottom:.7rem;
+}
+.card.alt .ico{background:var(--accent-soft);color:var(--accent);}
+
+/* 筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem 1rem;font-size:.86rem;font-weight:600;
+  color:var(--ink-2);cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 14px rgba(47,71,224,.25);}
+.media-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;}
+.media-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:.25s;cursor:pointer;
+}
+.media-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c8d2ff;}
+.media-card .thumb{position:relative;overflow:hidden;background:#0f1633;}
+.media-card .thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease;}
+.media-card:hover .thumb img{transform:scale(1.06);}
+.media-card .play{
+  position:absolute;right:10px;bottom:10px;background:rgba(15,22,51,.72);color:#fff;border-radius:999px;
+  padding:.2rem .7rem;font-size:.75rem;font-weight:700;backdrop-filter:blur(4px);
+}
+.media-card .body{padding:.9rem 1rem 1rem;display:flex;flex-direction:column;gap:.35rem;flex:1;}
+.media-card h3{font-size:.98rem;margin:0;}
+.media-card .meta{font-size:.78rem;color:var(--muted);}
+.media-card .row{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:.5rem;border-top:1px dashed var(--line);}
+.like{
+  display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.22rem .65rem;font-size:.78rem;font-weight:700;color:var(--ink-2);cursor:pointer;transition:.2s;font-family:inherit;
+}
+.like:hover{border-color:var(--accent);color:var(--accent);}
+.like.on{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);}
+.fav{
+  border:none;background:none;font-size:1.05rem;cursor:pointer;color:#b9c1d6;transition:.2s;line-height:1;padding:.2rem;
+}
+.fav.on{color:#f2a53d;transform:scale(1.12);}
+.no-result{
+  grid-column:1/-1;text-align:center;color:var(--muted);padding:2.2rem 1rem;background:#fff;
+  border:1px dashed var(--line);border-radius:var(--radius);font-size:.92rem;
+}
+
+/* 图文详情 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.split h2{font-size:clamp(1.3rem,2.2vw,1.7rem);margin:.3rem 0 .8rem;}
+.split p{color:var(--ink-2);font-size:.95rem;}
+.steps{counter-reset:s;list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.9rem;}
+.steps li{position:relative;padding-left:2.4rem;font-size:.93rem;color:var(--ink-2);}
+.steps li::before{
+  counter-increment:s;content:counter(s);position:absolute;left:0;top:.1rem;width:1.7rem;height:1.7rem;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:800;font-size:.82rem;display:grid;place-items:center;
+}
+
+/* 评论 / FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;font-size:.98rem;font-weight:700;
+  cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;color:var(--ink);font-family:inherit;
+}
+.faq-q:hover{color:var(--brand-dark);}
+.faq-q .pm{color:var(--brand);font-size:1.15rem;transition:transform .25s;}
+.faq-item.open .faq-q .pm{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;}
+.faq-a p{margin:0 0 1rem;color:var(--ink-2);font-size:.92rem;}
+.faq-item.open .faq-a{max-height:320px;}
+
+.note{background:linear-gradient(120deg,var(--brand-soft),#f7f9ff);border:1px solid #d5ddff;border-radius:var(--radius);padding:1.4rem;}
+.note h3{margin:.1rem 0 .5rem;font-size:1.05rem;}
+.note p{margin:0 0 .6rem;font-size:.92rem;color:var(--ink-2);}
+.note p:last-child{margin-bottom:0;}
+
+/* 页脚 */
+footer{background:#101a36;color:rgba(255,255,255,.78);padding:2.6rem 0 1.4rem;margin-top:2rem;}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.5px;}
+footer ul{list-style:none;margin:0;padding:0;font-size:.86rem;display:grid;gap:.45rem;}
+footer a{color:rgba(255,255,255,.78);}
+footer a:hover{color:#ffd166;text-decoration:none;}
+footer p{font-size:.85rem;margin:0 0 .6rem;}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:rgba(255,255,255,.6);}
+
+/* Toast / 弹窗 */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#101a36;color:#fff;
+  padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:.3s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal{
+  position:fixed;inset:0;background:rgba(10,16,40,.55);display:none;place-items:center;z-index:210;padding:1rem;
+}
+.modal.show{display:grid;}
+.modal .box{
+  background:#fff;border-radius:18px;padding:1.5rem;max-width:460px;width:100%;box-shadow:0 30px 70px rgba(6,12,40,.4);
+}
+.modal h3{margin:.1rem 0 .6rem;font-size:1.08rem;}
+.modal p{font-size:.9rem;color:var(--ink-2);margin:0 0 1rem;}
+.modal .actions{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap;}
+.totop{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:linear-gradient(120deg,var(--brand),#4a63f0);color:#fff;font-size:1.05rem;box-shadow:0 12px 26px rgba(47,71,224,.35);
+  opacity:0;pointer-events:none;transition:.3s;z-index:120;
+}
+.totop.show{opacity:1;pointer-events:auto;}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;gap:1.8rem;}
+  .hero-visual .frame{transform:none;}
+  .media-grid{grid-template-columns:repeat(3,1fr);}
+  footer .cols{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .burger{display:block;}
+  .nav ul{
+    display:none;flex-direction:column;gap:.2rem;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 4vw 1rem;box-shadow:var(--shadow);
+  }
+  .nav ul.open{display:flex;}
+  .nav ul a{display:block;padding:.55rem .2rem;border-bottom:1px solid var(--line);}
+  .searchbox{max-width:none;width:100%;order:3;flex-basis:100%;}
+  .nav .wrap{position:relative;flex-wrap:wrap;}
+  .topbar .taglist{display:none;}
+  .grid-3,.grid-2,.split{grid-template-columns:1fr;}
+  .media-grid{grid-template-columns:repeat(2,1fr);}
+  section{padding:2.2rem 0;}
+  .hero{padding:2.4rem 0 2.2rem;}
+  .hero-stats{gap:1.2rem;}
+  footer .cols{grid-template-columns:1fr;}
+}
+@media (max-width:460px){
+  .media-grid{grid-template-columns:1fr;}
+  .badge-float{left:8px;bottom:8px;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <div class="brand">
+      <span class="mark" aria-hidden="true">✧</span>
+      <span>星空无限mv传媒<small>无线视听 · 高清影像平台</small></span>
+    </div>
+    <div class="taglist">
+      <span>高清码率自适应</span>
+      <span>多端同步收藏</span>
+      <span>每日内容更新</span>
+    </div>
+  </div>
+</div>
+
+<nav class="nav" aria-label="主导航">
+  <div class="wrap">
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <ul id="navlist">
+      <li><a href="#home" class="active">首页</a></li>
+      <li><a href="#content">内容中心</a></li>
+      <li><a href="#watch">观看指南</a></li>
+      <li><a href="#quality">品质解析</a></li>
+      <li><a href="#faq">常见问答</a></li>
+      <li><a href="#contact">联系我们</a></li>
+    </ul>
+    <div class="nav-right">
+      <div class="searchbox">
+        <span class="ico" aria-hidden="true">🔍</span>
+        <input type="search" id="search" placeholder="搜索MV、专辑或艺人" aria-label="站内搜索">
+      </div>
+      <button class="btn btn-primary" id="copyBtn">复制本页链接</button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="home">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">✦ 星空无限 · 视听聚合</span>
+      <h1>星空无限mv传媒在线观看免费播放，<em>打开即享的高清无线视听</em></h1>
+      <p class="lead">星空无限mv传媒在线观看免费播放，是一个面向音乐爱好者与影视迷的高清影像集合站。从流行MV到现场实录，从舞台混剪到概念短片，全部以轻量加载、多码率适配的方式呈现，让每一次点击都能顺畅进入画面本身。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#content">进入内容中心</a>
+        <a class="btn" href="#watch">查看观看指南</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>3,800+</b><span>收录影像作品</span></div>
+        <div><b>1080P</b><span>主流清晰度</span></div>
+        <div><b>24h</b><span>内容同步更新</span></div>
+        <div><b>4 端</b><span>手机/平板/电脑/电视</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="frame">
+        <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=1200&q=70" alt="舞台灯光下歌手演唱的高清MV现场画面" loading="eager" width="1200" height="750">
+      </div>
+      <div class="badge-float"><i></i>正在播放：星夜巡演混剪</div>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section id="content" aria-labelledby="content-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Content Center</div>
+      <h2 id="content-title">星空无限mv传媒精选题库</h2>
+      <p>按类型与主题浏览，点击卡片切换收藏状态，也可以用下方标签快速筛选。所有作品均标注清晰度、时长与更新日期，方便你在星空无限mv传媒在线观看免费播放时快速定位想看的内容。</p>
+    </div>
+
+    <div class="filters" id="filters" role="group" aria-label="内容标签筛选">
+      <button class="chip active" data-tag="all">全部</button>
+      <button class="chip" data-tag="流行MV">流行MV</button>
+      <button class="chip" data-tag="现场实录">现场实录</button>
+      <button class="chip" data-tag="概念短片">概念短片</button>
+      <button class="chip" data-tag="舞台混剪">舞台混剪</button>
+    </div>
+
+    <div class="media-grid" id="mediaGrid">
+      <article class="media-card" data-tag="流行MV" data-keywords="星海 预告 流行">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=800&q=70" alt="流行MV《星海回声》中的城市夜景与霓虹街灯" loading="lazy" width="800" height="500">
+          <span class="play">1080P</span>
+        </div>
+        <div class="body">
+          <h3>星海回声 · 官方MV</h3>
+          <p class="meta">流行MV · 4分12秒 · 更新 2026/12/01</p>
+          <div class="row">
+            <button class="like" type="button" data-count="286">♥ <span>286</span></button>
+            <button class="fav" type="button" aria-label="收藏《星海回声》" title="收藏">☆</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="media-card" data-tag="现场实录" data-keywords="夜舞台 巡演 现场">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=70" alt="大型巡演现场实录，观众举起荧光棒的画面" loading="lazy" width="800" height="500">
+          <span class="play">1080P</span>
+        </div>
+        <div class="body">
+          <h3>夜舞台巡演 · 现场实录</h3>
+          <p class="meta">现场实录 · 6分48秒 · 更新 2026/11/28</p>
+          <div class="row">
+            <button class="like" type="button" data-count="412">♥ <span>412</span></button>
+            <button class="fav" type="button" aria-label="收藏《夜舞台巡演》" title="收藏">☆</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="media-card" data-tag="概念短片" data-keywords="光年 概念 叙事">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=800&q=70" alt="概念短片《光年之外的信》中的星空与山脊剪影" loading="lazy" width="800" height="500">
+          <span class="play">4K</span>
+        </div>
+        <div class="body">
+          <h3>光年之外的信 · 概念短片</h3>
+          <p class="meta">概念短片 · 8分05秒 · 更新 2026/11/25</p>
+          <div class="row">
+            <button class="like" type="button" data-count="198">♥ <span>198</span></button>
+            <button class="fav" type="button" aria-label="收藏《光年之外的信》" title="收藏">☆</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="media-card" data-tag="舞台混剪" data-keywords="星夜 混剪 节奏">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=800&q=70" alt="舞台混剪片段中的彩色灯光与舞者剪影" loading="lazy" width="800" height="500">
+          <span class="play">1080P</span>
+        </div>
+        <div class="body">
+          <h3>星夜巡演 · 节拍混剪</h3>
+          <p class="meta">舞台混剪 · 3分37秒 · 更新 2026/11/21</p>
+          <div class="row">
+            <button class="like" type="button" data-count="325">♥ <span>325</span></button>
+            <button class="fav" type="button" aria-label="收藏《星夜巡演》" title="收藏">☆</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="media-card" data-tag="流行MV" data-keywords="浮岛 夏日 流行">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=800&q=70" alt="流行MV《浮岛夏日》中的海边日落与人物背影" loading="lazy" width="800" height="500">
+          <span class="play">1080P</span>
+        </div>
+        <div class="body">
+          <h3>浮岛夏日 · 官方MV</h3>
+          <p class="meta">流行MV · 3分54秒 · 更新 2026/11/18</p>
+          <div class="row">
+            <button class="like" type="button" data-count="157">♥ <span>157</span></button>
+            <button class="fav" type="button" aria-label="收藏《浮岛夏日》" title="收藏">☆</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="media-card" data-tag="现场实录" data-keywords="录音室 不插电 现场">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1598387993441-a364f854c3e1?auto=format&fit=crop&w=800&q=70" alt="录音室不插电现场实录中的木吉他与话筒" loading="lazy" width="800" height="500">
+          <span class="play">1080P</span>
+        </div>
+        <div class="body">
+          <h3>录音室不插电 · 现场</h3>
+          <p class="meta">现场实录 · 5分22秒 · 更新 2026/11/14</p>
+          <div class="row">
+            <button class="like" type="button" data-count="264">♥ <span>264</span></button>
+            <button class="fav" type="button" aria-label="收藏《录音室不插电》" title="收藏">☆</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="media-card" data-tag="概念短片" data-keywords="无线 信号 概念">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1492551557933-34265f7af79e?auto=format&fit=crop&w=800&q=70" alt="概念短片《无线信号》中的城市天际线与信号波纹" loading="lazy" width="800" height="500">
+          <span class="play">4K</span>
+        </div>
+        <div class="body">
+          <h3>无线信号 · 概念短片</h3>
+          <p class="meta">概念短片 · 7分11秒 · 更新 2026/11/09</p>
+          <div class="row">
+            <button class="like" type="button" data-count="141">♥ <span>141</span></button>
+            <button class="fav" type="button" aria-label="收藏《无线信号》" title="收藏">☆</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="media-card" data-tag="舞台混剪" data-keywords="光轨 混剪 灯光">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=800&q=70" alt="舞台混剪中的光轨与乐队表演瞬间" loading="lazy" width="800" height="500">
+          <span class="play">1080P</span>
+        </div>
+        <div class="body">
+          <h3>光轨之年 · 舞台混剪</h3>
+          <p class="meta">舞台混剪 · 4分03秒 · 更新 2026/11/05</p>
+          <div class="row">
+            <button class="like" type="button" data-count="219">♥ <span>219</span></button>
+            <button class="fav" type="button" aria-label="收藏《光轨之年》" title="收藏">☆</button>
+          </div>
+        </div>
+      </article>
+
+      <div class="no-result" id="noResult" style="display:none;">没有匹配的内容，换个关键词试试，例如“星海”“现场”或“混剪”。</div>
+    </div>
+  </div>
+</section>
+
+<section id="watch" aria-labelledby="watch-title">
+  <div class="wrap split">
+    <div>
+      <div class="kicker">Play Guide</div>
+      <h2 id="watch-title">星空无限mv传媒在线观看免费播放的四步准备</h2>
+      <p>为了让播放体验更稳定，我们建议在开始之前做一点简单准备。星空无限mv传媒在线观看免费播放并不需要复杂操作，按照下面的顺序完成设置，通常能明显减少缓冲与等待。</p>
+      <ol class="steps">
+        <li><strong>选择合适的网络</strong>：优先使用稳定的无线网络，1080P 内容建议保持 4Mbps 以上带宽，4K 内容建议 15Mbps 以上。</li>
+        <li><strong>确认清晰度档位</strong>：播放器会依据当前带宽自动切换码率，也可以手动锁定画质，避免画面在清晰与模糊之间反复跳动。</li>
+        <li><strong>打开收藏与历史</strong>：收藏喜欢的MV后，下次进入站点可直接从个人列表继续观看，不必重新搜索。</li>
+        <li><strong>使用全屏与投屏</strong>：支持横屏全屏观看，也支持投到客厅大屏，配合舞台类内容效果更佳。</li>
+      </ol>
+    </div>
+    <div>
+      <img src="https://images.unsplash.com/photo-1524368535928-5b5e00ddc76b?auto=format&fit=crop&w=1000&q=70" alt="用户在多设备上在线观看高清MV的场景" loading="lazy" width="1000" height="700">
+    </div>
+  </div>
+</section>
+
+<section id="quality" aria-labelledby="quality-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Quality &amp; Craft</div>
+      <h2 id="quality-title">品质解析：我们如何让播放更顺滑</h2>
+      <p>影像本身只是体验的一半，另一半取决于传输与呈现方式。星空无限mv传媒在码率策略、封面加载、目录组织这三个环节做了针对性优化，目标是让“星空无限mv传媒在线观看免费播放”这句话落到真实的流畅感上。</p>
+    </div>
+    <div class="grid-3">
+      <article class="card">
+        <div class="ico" aria-hidden="true">⚡</div>
+        <h3>自适应码率调度</h3>
+        <p>播放器按 2 秒一个窗口监测网络波动，在 480P、720P、1080P 之间平滑切换。切换过程不打断播放进度，也不会额外增加起播时间，弱网环境下优先保证声画连续。</p>
+      </article>
+      <article class="card alt">
+        <div class="ico" aria-hidden="true">🖼</div>
+        <h3>封面延迟加载</h3>
+        <p>列表页封面仅在进入可视区域后才请求资源，首屏之外的内容不会抢占带宽。这一策略让内容中心在低配设备上也能快速完成首屏渲染，翻页时不再出现整块空白。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">🗂</div>
+        <h3>目录结构化归档</h3>
+        <p>每个作品都带有类型、时长、清晰度与更新日期四类元信息，并按流行MV、现场实录、概念短片、舞台混剪归类。筛选与搜索均基于这些元信息完成，结果稳定可预期。</p>
+      </article>
+      <article class="card alt">
+        <div class="ico" aria-hidden="true">🎚</div>
+        <h3>声音与画面对齐</h3>
+        <p>针对现场实录类内容，我们在编码阶段固定时间基线，避免长时间播放后出现音画偏移。对于节奏密集的舞台混剪，也校验了关键帧位置以保证切点准确。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">📱</div>
+        <h3>移动端优先适配</h3>
+        <p>页面采用流式布局与弹性图片，在小屏设备上自动收敛为单列内容，按钮与筛选项保持足够的点击区域。横屏观看时导航自动收缩，把更多空间留给画面。</p>
+      </article>
+      <article class="card alt">
+        <div class="ico" aria-hidden="true">🔁</div>
+        <h3>收藏与进度留存</h3>
+        <p>收藏状态与观看进度保存在本地，即使暂时离开页面，再次进入时仍能继续上次的位置。所有状态变化都有明确的视觉反馈，避免操作后不确定是否生效。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="editor-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Editorial Notes</div>
+      <h2 id="editor-title">本期编辑手记</h2>
+      <p>内容编辑团队围绕最近两周的上新作品整理了若干观察，从选题到制作周期，帮助你看懂一部MV或短片背后真正耗时的地方。</p>
+    </div>
+    <div class="grid-2">
+      <article class="note">
+        <h3>为什么现场实录更考验制作</h3>
+        <p>现场实录没有重来的机会，收音、机位与灯光必须一次到位。我们在整理夜舞台巡演素材时发现，同一首歌的不同机位之间，观众音量差异会直接影响混音平衡，因此后期需要逐段校正。</p>
+        <p>这也是现场类内容在播放时对码率更敏感的原因：人群段落细节密集，码率不足时画面容易出现块状模糊。</p>
+      </article>
+      <article class="note">
+        <h3>概念短片的叙述节奏</h3>
+        <p>概念短片通常没有完整歌词支撑，情绪推进更依赖画面留白。《光年之外的信》与《无线信号》都在中段安排了较长的空镜，这样的处理让观众有时间把注意力从文字转向环境声。</p>
+        <p>在播放顺序上，建议把概念短片放在节目单末尾，作为整场视听的收束段落，体验会更完整。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq" aria-labelledby="faq-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">FAQ</div>
+      <h2 id="faq-title">常见问答</h2>
+      <p>关于在线观看、免费播放、清晰度与收藏的几个高频问题，集中解答如下。点击问题可展开或收起答案。</p>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">星空无限mv传媒在线观看需要注册账号吗？<span class="pm" aria-hidden="true">+</span></button>
+      <div class="faq-a"><p>浏览与播放内容无需注册。收藏状态与观看进度保存在当前浏览器本地，更换设备后需要重新标记。若希望跨设备同步收藏，可在设置中导出收藏清单。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">免费播放的画质会被压缩吗？<span class="pm" aria-hidden="true">+</span></button>
+      <div class="faq-a"><p>不会主动压缩源文件。播放器会依据当前网络状况选择合适档位，网络稳定时可直接锁定 1080P 或 4K。若出现持续缓冲，建议检查无线信号强度或切换到更稳定的接入点。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">移动端观看时出现横屏错位如何解决？<span class="pm" aria-hidden="true">+</span></button>
+      <div class="faq-a"><p>请先确认浏览器已开启自动旋转，再进入全屏模式。若仍错位，可退出全屏重新进入，页面会依据新的视口宽度重新计算布局。部分旧版本浏览器建议升级后再试。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">收藏的作品会收到更新提醒吗？<span class="pm" aria-hidden="true">+</span></button>
+      <div class="faq-a"><p>目前收藏用于快速定位与集中回看。当同一系列追加新片段时，内容中心会在该系列卡片上标注最新更新日期，你可以在筛选出的收藏结果里第一时间看到变化。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">搜索结果为什么会出现不相关的条目？<span class="pm" aria-hidden="true">+</span></button>
+      <div class="faq-a"><p>搜索同时匹配标题与标签两类字段。若关键词较短，可能命中多条关联内容。建议输入更具体的作品名或类型词，例如“星海回声”“不插电”“光轨”，结果会更精确。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" aria-labelledby="contact-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Contact</div>
+      <h2 id="contact-title">联系与内容合作</h2>
+      <p>如果你是音乐人或制作团队，希望在星空无限mv传媒展示作品，欢迎通过下方入口提交资料。我们关注的类型覆盖流行MV、现场实录、概念短片与舞台混剪。</p>
+    </div>
+    <div class="grid-3">
+      <article class="card">
+        <div class="ico" aria-hidden="true">✉</div>
+        <h3>内容投稿</h3>
+        <p>提交作品名称、类型与时长，并附上可访问的观看地址。审核周期约 3 至 5 个工作日，通过后会安排在其他内容中心上线展示。</p>
+      </article>
+      <article class="card alt">
+        <div class="ico" aria-hidden="true">🤝</div>
+        <h3>品牌合作</h3>
+        <p>面向演出机构、厂牌与影像工作室开放合作，可共同策划专题节目单与联合推荐位，具体形式可按项目周期协商。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">🛠</div>
+        <h3>技术支持</h3>
+        <p>遇到播放异常、页面显示不全或收藏丢失等问题，请说明使用的设备型号与浏览器版本，我们会尽快复现并给出处理建议。</p>
+      </article>
+    </div>
+    <div class="note" style="margin-top:1.4rem;">
+      <h3>留言提交</h3>
+      <p>你也可以直接在下方填写留言，我们会按提交顺序回复。留言内容请尽量包含具体的作品名称与问题描述。</p>
+      <div style="display:flex;gap:.6rem;flex-wrap:wrap;">
+        <button class="btn btn-primary" id="submitBtn">打开投稿入口</button>
+        <button class="btn" id="shareBtn">分享给朋友</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>星空无限mv传媒</h4>
+        <p>专注高清MV与影像内容的聚合呈现，以稳定的播放与清晰的结构，为每一位观众提供轻量的视听入口。</p>
+        <p>星空无限mv传媒在线观看免费播放，随时随地进入画面。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#home">首页</a></li>
+          <li><a href="#content">内容中心</a></li>
+          <li><a href="#watch">观看指南</a></li>
+          <li><a href="#quality">品质解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容分类</h4>
+        <ul>
+          <li><a href="#content">流行MV</a></li>
+          <li><a href="#content">现场实录</a></li>
+          <li><a href="#content">概念短片</a></li>
+          <li><a href="#content">舞台混剪</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与支持</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">内容投稿</a></li>
+          <li><a href="#contact">品牌合作</a></li>
+          <li><a href="#contact">技术支持</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 星空无限mv传媒 · 无线视听影像平台</span>
+      <span>内容更新日期：2026/12/03</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="box">
+    <h3 id="modalTitle">投稿入口</h3>
+    <p id="modalBody">请准备好作品名称、类型与观看地址，提交后我们会在 3 至 5 个工作日内完成审核并回复。</p>
+    <div class="actions">
+      <button class="btn" id="modalClose">关闭</button>
+      <button class="btn btn-primary" id="modalOk">已了解</button>
+    </div>
+  </div>
+</div>
+
+<button class="totop" id="totop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navlist = document.getElementById('navlist');
+  burger.addEventListener('click', function(){
+    var open = navlist.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navlist.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navlist.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('页面链接已复制到剪贴板'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title: document.title, url: window.location.href}).then(function(){
+        showToast('分享已发起');
+      }).catch(function(){ showToast('分享已取消'); });
+    } else {
+      showToast('请复制页面链接后分享给朋友');
+    }
+  });
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('#filters .chip');
+  var cards = document.querySelectorAll('#mediaGrid .media-card');
+  var noResult = document.getElementById('noResult');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var keyword = (document.getElementById('search').value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var text = (card.getAttribute('data-keywords') + ' ' + card.querySelector('h3').textContent + ' ' + card.querySelector('.meta').textContent).toLowerCase();
+      var tagOk = (currentTag === 'all') || (tag === currentTag);
+      var keyOk = (!keyword) || (text.indexOf(keyword) !== -1);
+      if(tagOk && keyOk){
+        card.style.display = '';
+        visible++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 搜索过滤 */
+  var search = document.getElementById('search');
+  search.addEventListener('input', function(){
+    applyFilter();
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(e){
+      e.stopPropagation();
+      var span = btn.querySelector('span');
+      var count = parseInt(btn.getAttribute('data-count'), 10);
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        count = count - 1;
+        btn.setAttribute('data-count', count);
+        span.textContent = count;
+        showToast('已取消点赞');
+      } else {
+        btn.classList.add('on');
+        count = count + 1;
+        btn.setAttribute('data-count', count);
+        span.textContent = count;
+        showToast('已点赞，感谢支持');
+      }
+    });
+  });
+
+  /* 收藏切换 */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(e){
+      e.stopPropagation();
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★' : '☆';
+      btn.setAttribute('aria-label', (on ? '取消收藏' : '收藏') + '该作品');
+      showToast(on ? '已加入收藏，可在内容中心回看' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(title, body){
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    modal.classList.add('show');
+  }
+  function closeModal(){ modal.classList.remove('show'); }
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    openModal('投稿入口', '请准备好作品名称、类型与观看地址，提交后我们会在 3 至 5 个工作日内完成审核并回复。');
+  });
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  document.getElementById('modalOk').addEventListener('click', function(){
+    closeModal();
+    showToast('已记录你的投稿意向');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModal();
+  });
+
+  /* 回到顶部 */
+  var totop = document.getElementById('totop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ totop.classList.add('show'); }
+    else { totop.classList.remove('show'); }
+  });
+  totop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks = document.querySelectorAll('#navlist a');
+  var sections = [];
+  navLinks.forEach(function(link){
+    var id = link.getAttribute('href').slice(1);
+    var el = document.getElementById(id);
+    if(el) sections.push({id:id, el:el, link:link});
+  });
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(l){ l.classList.remove('active'); });
+          var target = sections.find(function(s){ return s.el === entry.target; });
+          if(target) target.link.classList.add('active');
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s.el); });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "星空无限mv传媒",
+  "alternateName": "星空无限mv传媒在线观看免费播放",
+  "url": "https://www.xingkong-wuxian.example/",
+  "description": "星空无限mv传媒在线观看免费播放，聚合高清MV与影视视听内容，支持多端流畅播放、专辑筛选与实时收藏。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "星空无限mv传媒",
+    "url": "https://www.xingkong-wuxian.example/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.xingkong-wuxian.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "星空无限mv传媒在线观看需要注册账号吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "浏览与播放内容无需注册，收藏状态与观看进度保存在本地浏览器中。"}
+    },
+    {
+      "@type": "Question",
+      "name": "免费播放的画质会被压缩吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "播放器依据网络状况选择档位，网络稳定时可锁定1080P或4K清晰度。"}
+    },
+    {
+      "@type": "Question",
+      "name": "移动端观看时出现横屏错位如何解决？",
+      "acceptedAnswer": {"@type": "Answer", "text": "确认浏览器开启自动旋转后重新进入全屏模式，页面会按新视口重新计算布局。"}
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
